@@ -1,0 +1,12 @@
+{
+  "name": "lambda-scalability-test",
+  "version": "1.0.0",
+  "main": "load_tester.js",
+  "type": "module",
+  "scripts": {
+    "start": "node load_tester.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
